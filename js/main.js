@@ -3,8 +3,9 @@ const SITE = {
   name: 'LUCCAR',
   tel: '1666-7590',
   telLink: 'tel:16667590',
-  address: '',      // 예: 서울시 OO구 OO로 00
-  hours: '',        // 예: 평일 09:00~19:00 / 토 09:00~15:00 / 일요일 휴무
+  address: '전북특별자치도 군산시 백릉로 9',
+  addressEn: '9 Baengneung-ro, Gunsan-si, Jeonbuk State, Republic of Korea',
+  hours: '10:00 ~ 20:00',
   sns: [
     {cls:'f-blog',  name:'네이버 블로그', sub:'시공 후기·작업기',   url:'https://blog.naver.com/luccarkr', icon:'blog'},
     {cls:'f-cafe',  name:'네이버 카페',   sub:'고객 커뮤니티',      url:'https://cafe.naver.com/luccar',   icon:'cafe'},
@@ -71,7 +72,7 @@ if (fam) fam.innerHTML = SITE.sns.map(s => `<a class="${s.cls}" href="${esc(s.ur
 /* 푸터 */
 const foot = document.getElementById('foot');
 if (foot) foot.innerHTML = `<div class="wrap"><div><strong style="color:#fff">LUCCAR 루카</strong><br>자동차 전장수리 · 코딩 · 네비게이션 · 블랙박스 · 썬팅 · LED · 랩핑</div>
-  <div>대표번호 <a href="${SITE.telLink}">${esc(SITE.tel)}</a>${SITE.address ? '<br>' + esc(SITE.address) : ''}<br>© ${new Date().getFullYear()} luccar.kr</div></div>`;
+  <div>대표번호 <a href="${SITE.telLink}">${esc(SITE.tel)}</a>${SITE.address ? '<br>' + esc(SITE.address) + '<br>' + esc(SITE.addressEn) : ''}${SITE.hours ? '<br>영업시간 ' + esc(SITE.hours) : ''}<br>© ${new Date().getFullYear()} luccar.kr</div></div>`;
 
 /* 주소·영업시간 채우기 */
 document.querySelectorAll('[data-site]').forEach(el => { const v = SITE[el.dataset.site]; if (v) { el.textContent = v; el.classList.remove('blank'); } });
