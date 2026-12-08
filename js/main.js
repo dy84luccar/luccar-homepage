@@ -16,29 +16,30 @@ const SITE = {
 
 /* 메인 슬라이드: images 폴더에 사진을 넣고 img 경로를 적으면 됩니다. 비워두면 임시 그림이 나옵니다. */
 const SLIDES = [
-  {img:'', tag:'전장수리', title:'차량 전기·전장 문제, 원인부터 정확하게', text:'배선, 센서, 시동·충전 계통까지 진단하고 수리합니다.', tone:'#2b3440'},
-  {img:'', tag:'코딩',     title:'숨어 있는 순정 기능을 깨웁니다',       text:'차종별 옵션 코딩과 기능 활성화.', tone:'#3a2b2b'},
-  {img:'', tag:'블랙박스·네비', title:'깔끔한 매립, 확실한 상시전원',    text:'블랙박스, 네비게이션, 후방카메라 장착.', tone:'#25323a'},
-  {img:'', tag:'썬팅',     title:'여름은 시원하게, 실내는 프라이빗하게', text:'열차단 필름 전면·측후면 시공.', tone:'#1f2a30'},
-  {img:'', tag:'LED·랩핑', title:'내 차만의 분위기를 완성합니다',        text:'실내외 LED 튜닝과 부분·전체 랩핑.', tone:'#2f2a3a'}
+  {img:'images/slide-01-ambient-led.jpg',      tag:'LED',       title:'실내 앰비언트 라이트로 분위기를 바꿉니다', text:'도어·대시보드 라인까지 자연스럽게 이어지는 실내 LED 시공.', tone:'#2b3440'},
+  {img:'images/slide-02-interior-custom.jpg',  tag:'실내 커스텀', title:'가죽과 조명, 실내를 새 차처럼',         text:'실내 가죽 작업과 LED를 함께 시공합니다.', tone:'#3a2b2b'},
+  {img:'images/slide-06-digital-cluster.jpg',  tag:'코딩',       title:'숨어 있는 순정 기능을 깨웁니다',         text:'디지털 계기판과 차종별 옵션 코딩.', tone:'#25323a'},
+  {img:'images/slide-04-climate-led.jpg',      tag:'전장수리',    title:'공조 패널 LED까지 정확하게',             text:'버튼·패널 LED 수리와 튜닝, 전기 계통 진단.', tone:'#1f2a30'},
+  {img:'images/slide-05-rear-seat-leather.jpg',tag:'실내 랩핑',   title:'시트와 천장, 꼼꼼한 가죽 마감',           text:'천장·시트 가죽 랩핑으로 실내 고급감을 높입니다.', tone:'#2f2a3a'},
+  {img:'images/slide-03-center-display.jpg',   tag:'디스플레이',  title:'센터 디스플레이 깔끔하게 장착',           text:'네비게이션·디스플레이 장착과 매립.', tone:'#2b3440'}
 ];
 
-/* 갤러리: cat 은 아래 CATS 중 하나 */
-const CATS = ['전체','전장수리','코딩','블랙박스·네비','썬팅','LED','랩핑'];
+/* 갤러리: cat 이 필터 버튼이 됩니다 (사진이 있는 분야만 표시) */
 const GALLERY = [
-  {img:'', cat:'전장수리', title:'배선 점검 및 수리'},
-  {img:'', cat:'코딩', title:'옵션 코딩'},
-  {img:'', cat:'블랙박스·네비', title:'블랙박스 매립 장착'},
-  {img:'', cat:'블랙박스·네비', title:'네비게이션 교체'},
-  {img:'', cat:'썬팅', title:'전면 열차단 썬팅'},
-  {img:'', cat:'썬팅', title:'측후면 썬팅'},
-  {img:'', cat:'LED', title:'실내 앰비언트 LED'},
-  {img:'', cat:'LED', title:'헤드램프 LED'},
-  {img:'', cat:'랩핑', title:'루프 블랙 랩핑'},
-  {img:'', cat:'랩핑', title:'전체 컬러 랩핑'},
-  {img:'', cat:'전장수리', title:'시동·충전 계통 진단'},
-  {img:'', cat:'코딩', title:'계기판 기능 활성화'}
+  {img:'images/slide-01-ambient-led.jpg',        cat:'LED',      title:'도어 앰비언트 라이트'},
+  {img:'images/gallery-03-ambient-green.jpg',    cat:'LED',      title:'센터페시아 앰비언트'},
+  {img:'images/slide-02-interior-custom.jpg',    cat:'LED',      title:'콘솔 LED와 실내 커스텀'},
+  {img:'images/gallery-04-climate-panel.jpg',    cat:'전장수리', title:'공조 패널 LED'},
+  {img:'images/gallery-05-pcb-led-repair.jpg',   cat:'전장수리', title:'패널 기판 LED 수리'},
+  {img:'images/slide-06-digital-cluster.jpg',    cat:'코딩',     title:'디지털 계기판'},
+  {img:'images/slide-03-center-display.jpg',     cat:'디스플레이', title:'센터 디스플레이 장착'},
+  {img:'images/gallery-06-dashboard-work.jpg',   cat:'실내 랩핑', title:'실내 분해 작업 중'},
+  {img:'images/gallery-07-headliner-install.jpg',cat:'실내 랩핑', title:'천장 가죽 시공'},
+  {img:'images/gallery-01-headliner-leather.jpg',cat:'실내 랩핑', title:'천장·시트 가죽 마감'},
+  {img:'images/slide-05-rear-seat-leather.jpg',  cat:'실내 랩핑', title:'뒷좌석 가죽 시트'},
+  {img:'images/gallery-02-trunk-view-interior.jpg',cat:'실내 랩핑', title:'완성된 실내'}
 ];
+const CATS = ['전체', ...new Set(GALLERY.map(g => g.cat))];
 /* ================================================================ */
 
 {
