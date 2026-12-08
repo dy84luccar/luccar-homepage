@@ -20,8 +20,7 @@ const SLIDES = [
   {img:'images/slide-02-interior-custom.jpg',  tag:'실내 커스텀', title:'가죽과 조명, 실내를 새 차처럼',         text:'실내 가죽 작업과 LED를 함께 시공합니다.', tone:'#3a2b2b'},
   {img:'images/slide-06-digital-cluster.jpg',  tag:'코딩',       title:'숨어 있는 순정 기능을 깨웁니다',         text:'디지털 계기판과 차종별 옵션 코딩.', tone:'#25323a'},
   {img:'images/slide-04-climate-led.jpg',      tag:'전장수리',    title:'공조 패널 LED까지 정확하게',             text:'버튼·패널 LED 수리와 튜닝, 전기 계통 진단.', tone:'#1f2a30'},
-  {img:'images/slide-05-rear-seat-leather.jpg',tag:'실내 랩핑',   title:'시트와 천장, 꼼꼼한 가죽 마감',           text:'천장·시트 가죽 랩핑으로 실내 고급감을 높입니다.', tone:'#2f2a3a'},
-  {img:'images/slide-03-center-display.jpg',   tag:'디스플레이',  title:'센터 디스플레이 깔끔하게 장착',           text:'네비게이션·디스플레이 장착과 매립.', tone:'#2b3440'}
+  {img:'images/slide-05-rear-seat-leather.jpg',tag:'실내 랩핑',   title:'시트와 천장, 꼼꼼한 가죽 마감',           text:'천장·시트 가죽 랩핑으로 실내 고급감을 높입니다.', tone:'#2f2a3a'}
 ];
 
 /* 갤러리: cat 이 필터 버튼이 됩니다 (사진이 있는 분야만 표시) */
@@ -32,7 +31,6 @@ const GALLERY = [
   {img:'images/gallery-04-climate-panel.jpg',    cat:'전장수리', title:'공조 패널 LED'},
   {img:'images/gallery-05-pcb-led-repair.jpg',   cat:'전장수리', title:'패널 기판 LED 수리'},
   {img:'images/slide-06-digital-cluster.jpg',    cat:'코딩',     title:'디지털 계기판'},
-  {img:'images/slide-03-center-display.jpg',     cat:'디스플레이', title:'센터 디스플레이 장착'},
   {img:'images/gallery-06-dashboard-work.jpg',   cat:'실내 랩핑', title:'실내 분해 작업 중'},
   {img:'images/gallery-07-headliner-install.jpg',cat:'실내 랩핑', title:'천장 가죽 시공'},
   {img:'images/gallery-01-headliner-leather.jpg',cat:'실내 랩핑', title:'천장·시트 가죽 마감'},
