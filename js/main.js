@@ -20,7 +20,8 @@ const SLIDES = [
   {img:'images/slide-02-interior-custom.jpg',  tag:'실내 커스텀', title:'가죽과 조명, 실내를 새 차처럼',         text:'실내 가죽 작업과 LED를 함께 시공합니다.', tone:'#3a2b2b'},
   {img:'images/slide-06-digital-cluster.jpg',  tag:'코딩',       title:'숨어 있는 순정 기능을 깨웁니다',         text:'디지털 계기판과 차종별 옵션 코딩.', tone:'#25323a'},
   {img:'images/slide-04-climate-led.jpg',      tag:'전장수리',    title:'공조 패널 LED까지 정확하게',             text:'버튼·패널 LED 수리와 튜닝, 전기 계통 진단.', tone:'#1f2a30'},
-  {img:'images/slide-05-rear-seat-leather.jpg',tag:'실내 랩핑',   title:'시트와 천장, 꼼꼼한 가죽 마감',           text:'천장·시트 가죽 랩핑으로 실내 고급감을 높입니다.', tone:'#2f2a3a'}
+  {img:'images/slide-05-rear-seat-leather.jpg',tag:'실내 랩핑',   title:'시트와 천장, 꼼꼼한 가죽 마감',           text:'천장·시트 가죽 랩핑으로 실내 고급감을 높입니다.', tone:'#2f2a3a'},
+  {img:'images/gallery-05-pcb-led-repair.jpg', tag:'가맹문의', title:'LUCCAR와 함께할 가맹 파트너를 찾습니다', text:'자동차 전장·LED·실내 커스텀 전문점 창업, 가맹 상담은 대표번호로 편하게 문의해 주세요.', tone:'#25323a', cta:'☎ 가맹 상담 1666-7590', href:'tel:16667590'}
 ];
 
 /* 갤러리: cat 이 필터 버튼이 됩니다 (사진이 있는 분야만 표시) */
@@ -80,7 +81,7 @@ const hero = document.getElementById('hero');
 if (hero) {
   hero.insertAdjacentHTML('afterbegin', SLIDES.map((s, i) => `<div class="slide${i ? '' : ' on'}" aria-hidden="${i ? 'true' : 'false'}">
     ${s.img ? `<img src="${esc(s.img)}" alt="${esc(s.title)}"${i ? ' loading="lazy"' : ''}>` : `<div class="ph" style="background:radial-gradient(circle at 70% 40%, ${s.tone}, #0d0f11 70%)">${car(s.tone)}</div>`}
-    <div class="cap"><div class="wrap"><span class="tag">${esc(s.tag)}</span>${i ? '<h2>' : '<h1>'}${esc(s.title)}${i ? '</h2>' : '</h1>'}<p>${esc(s.text)}</p></div></div></div>`).join(''));
+    <div class="cap"><div class="wrap"><span class="tag">${esc(s.tag)}</span>${i ? '<h2>' : '<h1>'}${esc(s.title)}${i ? '</h2>' : '</h1>'}<p>${esc(s.text)}</p>${s.cta ? `<a class="btn red" style="margin-top:18px" href="${esc(s.href)}">${esc(s.cta)}</a>` : ''}</div></div></div>`).join(''));
   const slides = hero.querySelectorAll('.slide');
   const dots = document.getElementById('dots');
   dots.innerHTML = SLIDES.map((s, i) => `<button aria-label="${i + 1}번째 사진: ${esc(s.tag)}"${i ? '' : ' class="on"'}></button>`).join('');

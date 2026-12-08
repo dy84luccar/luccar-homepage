@@ -42,7 +42,7 @@ h3{font-size:19px;font-weight:700}
 /* hero slideshow */
 .hero{position:relative;background:var(--dark);color:#fff;height:clamp(420px,72vh,720px);overflow:hidden}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
-.slide.on{opacity:1}
+.slide{pointer-events:none}.slide.on{opacity:1;pointer-events:auto}
 .slide img,.slide .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,14,.78) 0%,rgba(10,12,14,.35) 55%,rgba(10,12,14,.1) 100%),linear-gradient(0deg,rgba(10,12,14,.7) 0%,transparent 45%)}
 .cap{position:absolute;z-index:2;left:0;right:0;bottom:clamp(56px,10vh,110px)}
