@@ -28,6 +28,8 @@ h3{font-size:19px;font-weight:700}
 .top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
 .logo{font-weight:900;font-size:24px;letter-spacing:.02em;text-decoration:none;color:#fff}
 .logo b{color:var(--red)}
+.logo img{display:block;height:46px;width:auto;margin:9px 0}
+@media(max-width:480px){.logo img{height:38px}}
 .nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 .nav a{text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px;color:#d6dade}
 .nav a:hover,.nav a[aria-current=page]{color:#fff;background:#2a2f35}

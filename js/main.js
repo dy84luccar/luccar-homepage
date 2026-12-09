@@ -58,7 +58,7 @@ const page = document.body.dataset.page || '';
 const links = [['index.html','홈','home'],['about.html','회사 소개','about'],['gallery.html','작업 갤러리','gallery'],['location.html','오시는 길','location'],['contact.html','연락처','contact']];
 const head = document.getElementById('top');
 if (head) head.innerHTML = `<div class="wrap">
-  <a class="logo" href="index.html">LUC<b>CAR</b></a>
+  <a class="logo" href="index.html"><img src="images/logo-white.png" alt="LUCCAR 루카 - The Best Mechanic Always Ahead, SINCE 2010" width="275" height="96"></a>
   <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">메뉴</button>
   <nav class="nav" id="nav">${links.map(([h,t,k]) => `<a href="${h}"${k===page?' aria-current="page"':''}>${t}</a>`).join('')}</nav>
   <a class="call" href="${SITE.telLink}">☎ ${esc(SITE.tel)}</a></div>`;
